@@ -1,0 +1,5 @@
+﻿tranche_longueur,tweets,exactitude,f1_macro
+très court,731,0.752,0.756
+court,706,0.826,0.786
+long,750,0.844,0.732
+très long,670,0.878,0.705

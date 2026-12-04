@@ -1,0 +1,7 @@
+﻿modele,accuracy_moy,accuracy_std,f1_macro_moy,f1_macro_std,precision_macro_moy,precision_macro_std,recall_macro_moy,recall_macro_std,duree_s
+SVM linéaire,0.81544,0.007,0.76101,0.01144,0.76645,0.01121,0.75634,0.01271,6.88868
+Régression logistique,0.80625,0.00646,0.76005,0.00993,0.75049,0.01018,0.77247,0.01107,12.23367
+Naive Bayes (Complement),0.80275,0.00263,0.72193,0.00568,0.76785,0.00281,0.70111,0.00598,4.07298
+Forêt aléatoire,0.75392,0.00738,0.64181,0.01238,0.73338,0.0101,0.60289,0.01229,37.87052
+Repère : tirage selon proportions,0.47475,0.0092,0.33679,0.01058,0.33681,0.01064,0.33679,0.01052,12.25471
+Repère : classe majoritaire,0.6349,0.00014,0.25889,3e-05,0.21163,5e-05,0.33333,0.0,12.70007

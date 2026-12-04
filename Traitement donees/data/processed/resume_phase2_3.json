@@ -1,0 +1,77 @@
+{
+  "jeu_de_variables_retenu": "D_B_plus_caracteres",
+  "n_variables": 61345,
+  "cv_f1_macro_par_jeu": {
+    "A_mots_unigrammes": 0.7329,
+    "B_mots_uni_bigrammes": 0.7478,
+    "C_sans_mots_vides": 0.7283,
+    "D_B_plus_caracteres": 0.7601,
+    "E_B_plus_derivees": 0.7407,
+    "F_B_car_derivees": 0.7563
+  },
+  "cv_f1_macro_par_modele": {
+    "SVM linéaire": 0.761,
+    "Régression logistique": 0.7601,
+    "Naive Bayes (Complement)": 0.7219,
+    "Forêt aléatoire": 0.6418,
+    "Repère : tirage selon proportions": 0.3368,
+    "Repère : classe majoritaire": 0.2589
+  },
+  "modele_retenu": "SVM linéaire",
+  "hyperparametres": {
+    "clf__C": 0.1,
+    "clf__class_weight": "balanced"
+  },
+  "cv_f1_macro_modele_retenu": 0.7634,
+  "test": {
+    "accuracy": 0.8239,
+    "f1_macro": 0.7707,
+    "f1_macro_IC95": [
+      0.7529,
+      0.788
+    ],
+    "par_classe": {
+      "negative": {
+        "precision": 0.8871,
+        "rappel": 0.8969,
+        "f1": 0.892,
+        "effectif_test": 1814
+      },
+      "neutral": {
+        "precision": 0.6667,
+        "rappel": 0.6767,
+        "f1": 0.6717,
+        "effectif_test": 597
+      },
+      "positive": {
+        "precision": 0.7746,
+        "rappel": 0.7242,
+        "f1": 0.7486,
+        "effectif_test": 446
+      }
+    },
+    "repere_majoritaire_f1_macro": 0.2589,
+    "reference_phase1_f1_macro": 0.7415
+  },
+  "erreurs_total": 503,
+  "confusion_principale": [
+    {
+      "airline_sentiment": "negative",
+      "pred_sentiment": "neutral",
+      "erreurs": 145,
+      "% des erreurs": 28.8
+    },
+    {
+      "airline_sentiment": "neutral",
+      "pred_sentiment": "negative",
+      "erreurs": 141,
+      "% des erreurs": 28.0
+    },
+    {
+      "airline_sentiment": "positive",
+      "pred_sentiment": "negative",
+      "erreurs": 66,
+      "% des erreurs": 13.1
+    }
+  ]
+}

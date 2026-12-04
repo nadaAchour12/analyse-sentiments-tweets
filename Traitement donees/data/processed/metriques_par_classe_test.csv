@@ -1,0 +1,4 @@
+﻿,precision,rappel,f1,effectif_test
+negative,0.8871,0.8969,0.892,1814
+neutral,0.6667,0.6767,0.6717,597
+positive,0.7746,0.7242,0.7486,446

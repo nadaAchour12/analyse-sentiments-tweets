@@ -1,0 +1,8 @@
+﻿,tweets concernés,%
+avec URL,1173,8.0
+avec mention (@),14640,100.0
+avec hashtag (#),2375,16.2
+commençant par RT,4,0.0
+avec entité HTML (&amp; ...),720,4.9
+"avec caractère non-ASCII (émojis, apostrophes courbes...)",836,5.7
+très courts (< 20 caractères),158,1.1

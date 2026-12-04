@@ -1,0 +1,7 @@
+﻿airline_sentiment,pred_sentiment,erreurs,% des erreurs
+negative,neutral,145,28.8
+neutral,negative,141,28.0
+positive,negative,66,13.1
+positive,neutral,57,11.3
+neutral,positive,52,10.3
+negative,positive,42,8.3

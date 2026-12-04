@@ -1,0 +1,4 @@
+﻿,accuracy,f1_macro,f1_pondere
+Repère : classe majoritaire,0.6349,0.2589,0.4932
+Référence phase 1 (LogReg + jeu B),0.7921,0.7415,0.7965
+"Modèle retenu (SVM linéaire, jeu D)",0.8239,0.7707,0.8236

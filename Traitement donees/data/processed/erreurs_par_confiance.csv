@@ -1,0 +1,4 @@
+﻿tranche_confiance,tweets,exactitude,f1_macro
+< 0.6,39,0.333,0.33
+0.6 - 0.8,762,0.652,0.638
+= 1.0,2056,0.897,0.842
